@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: #1d3017;
+  background-color: #FCFEFB;
+  -webkit-font-smoothing: antialiased;
+}
